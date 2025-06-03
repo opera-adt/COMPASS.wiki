@@ -2,7 +2,7 @@ Welcome to the COMPASS wiki!
 
 ## To-do list for SAS release
 
-### 1. Before the release cut
+### Before the release cut
 1. Update [`Dockerfile`](https://github.com/opera-adt/COMPASS/blob/main/docker/Dockerfile)
 2. Update the dependencies by re-solving them from [`environment.yml`](https://github.com/opera-adt/COMPASS/blob/main/environment.yml)
 3. Make sure the updated package passes the tests.
